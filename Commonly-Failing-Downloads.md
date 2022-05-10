@@ -4,10 +4,6 @@
 
 ### LoversLab Specific Files
 
-You only need one of these, not both: [BakaFactory ABC LE SE Link 1](https://drive.google.com/file/d/17Ox4I4P0rJUIHCPltum-iq8JTBx-vA9j) || [BakaFactory ABC LE SE Link 2](https://mega.nz/file/VKR3XSAJ#xUVobykTvUfSsY_Fbu0nkk8cE5gc1p0SjH760N5-9iE=)
-
-[BakaFactory ABC LE SE.7z](https://mega.nz/file/VKR3XSAJ#xUVobykTvUfSsY_Fbu0nkk8cE5gc1p0SjH760N5-9iE=)
-
 [SLAL_Billyy_Animations_v2.91.7z](https://www.loverslab.com/files/file/5330-billyys-animations-for-se/)
 
 [Creature Framework 1.1.0-pre2A-SE.7z](https://www.loverslab.com/files/file/5462-creature-framework-se/)
