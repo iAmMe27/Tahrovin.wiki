@@ -10,7 +10,7 @@
 
 [MoreNastyCritters_v12_6SE.7z](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
 
-[Schlongs_of_Skyrim_SE - v1.1).4.rar](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
+[Schlongs_of_Skyrim_SE - v1.1.4.rar](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
 [Schlongs_of_Skyrim_SE_VR - v1.0.7z](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
