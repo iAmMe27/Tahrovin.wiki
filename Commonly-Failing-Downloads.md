@@ -32,4 +32,8 @@
 
 [SL VRpatch Beta8 38 - test.7z](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
+[SL VRpatch hotfix for v38.7z](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
+
 [SOS Uncloaked](https://www.loverslab.com/files/file/19122-schlongs-of-skyrim-uncloaked/)
+
+[SOS - Futanari CBBE SSE V1.1b.7z](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
