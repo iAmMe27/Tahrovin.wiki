@@ -35,3 +35,9 @@
 [SL VRpatch hotfix for v38.7z](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
 [SOS - Futanari CBBE SSE V1.1b.7z](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
+
+### Google Drive/Mega Files
+
+[High Poly Head v1.4 SE](https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing)
+
+[TAWOBA Remastered V6.1 CBBE](https://drive.google.com/file/d/1c6Q4AivQcnXN_rio_hNXySf-4x6y5qA1/view)
