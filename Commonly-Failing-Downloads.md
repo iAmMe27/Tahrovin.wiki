@@ -44,6 +44,6 @@
 
 [ED Horns SSE](https://mega.nz/file/o6o1wIhC#dX4vfLGvsYjzUmGxH7ECyyB0KuN3ELB0KFXybH8-Yyk)
 
-[Nord Queen Armor](https://www.mediafire.com/file/hl8rmbx64o1d8cm/Nord+Queen+[SE]+-+CBBE.7z/file]
+[Nord Queen Armor](https://www.mediafire.com/file/hl8rmbx64o1d8cm/Nord+Queen+[SE]+-+CBBE.7z/file)
 
-[Nord Queen Armor - 4k Textures](ttps://www.mediafire.com/file/loz8ltagu4782tk/Nord_Queen_%255BSE%255D_-_4K_textures.7z/file)
+[Nord Queen Armor - 4k Textures](https://www.mediafire.com/file/loz8ltagu4782tk/Nord_Queen_%255BSE%255D_-_4K_textures.7z/file)
