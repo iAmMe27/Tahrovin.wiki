@@ -41,3 +41,9 @@
 [High Poly Head v1.4 SE](https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing)
 
 [TAWOBA Remastered V6.1 CBBE](https://drive.google.com/file/d/1c6Q4AivQcnXN_rio_hNXySf-4x6y5qA1/view)
+
+[ED Horns SSE](https://mega.nz/file/o6o1wIhC#dX4vfLGvsYjzUmGxH7ECyyB0KuN3ELB0KFXybH8-Yyk)
+
+[Nord Queen Armor](https://www.mediafire.com/file/hl8rmbx64o1d8cm/Nord+Queen+[SE]+-+CBBE.7z/file]
+
+[Nord Queen Armor - 4k Textures](ttps://www.mediafire.com/file/loz8ltagu4782tk/Nord_Queen_%255BSE%255D_-_4K_textures.7z/file)
