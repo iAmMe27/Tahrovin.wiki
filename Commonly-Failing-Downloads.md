@@ -47,3 +47,5 @@
 [Nord Queen Armor](https://www.mediafire.com/file/hl8rmbx64o1d8cm/Nord+Queen+[SE]+-+CBBE.7z/file)
 
 [Nord Queen Armor - 4k Textures](https://www.mediafire.com/file/loz8ltagu4782tk/Nord_Queen_%255BSE%255D_-_4K_textures.7z/file)
+
+[Pubic Hair Overlays SE](https://drive.google.com/uc?id=1_sYhna-VKSKFOG8mNA8dWpByvNba42ZG&export=download)
