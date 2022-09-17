@@ -7,7 +7,7 @@ Adding back Yamete will ***not*** be covered under official support, please keep
 ## Re-adding Yamete
 
 1. From the `OPTIONALS` category in MO2, tick Yamete V3.2 
-2. In the right pane of MO2, move `Yamete.esp` to priority **120** - it must be above `Lux.esp`
+2. In the right pane of MO2, move `Yamete.esp` **above** `Lux.esp`
 3. In the top right of MO2, run **Nemesis Unlimited Behaviour Engine**
 4. In the Nemesis window, click `Update Engine`
 5. Once the engine update is done, click `Run Nemesis Behaviour Engine` and let it complete
