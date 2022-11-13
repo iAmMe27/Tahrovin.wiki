@@ -1,0 +1,4 @@
+Mods in the `Risky Mods` category are mods that work 99% of the time but have the odd issue here and there, they are usually new mods that are still finding their ground and the author working out issues and fixing them. Enabling these mods may cause crashes and whatnot in your game but if you want to try them out, you can. **Note: if you enable these mods, please keep crash reports and the like to the #tahrovin-modifications channel.**
+
+### Paraphernalia
+As of Tahrovin V0.9.3, Paraphernalia has been moved to the Risky Mods category as it causes somewhat inconsistent crashing for some people in caves and some other interior cells. If you wish to use this mod, expand the Risky Mods category in MO2 and activate the base mod and the patches. In the right pane of MO2, Paraphernalia should be at priority `222`, the Strange Runes patch should be priority `223` and the CR patch at `224`.
