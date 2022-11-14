@@ -10,7 +10,7 @@
 
 [Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
 
-[Racemenu_ED_Horns_SSE]("https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1")
+[Racemenu_ED_Horns_SSE](https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1)
 
 [Schlongs_of_Skyrim_SE_VR - v1.0](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
