@@ -4,7 +4,7 @@ Changing the gesture binding is pretty simple:
 
 ![VRIK 1](https://raw.githubusercontent.com/iAmMe27/Tahrovin/main/img/VRIK1.png)
 
-2. In the `Select Gesture to Edit` section of the menu, selected `Left Hand Touchpad Press` and select an alternative option, such as `Left Hand Thumbstick Press`
+2. In the `Select Gesture to Edit` section of the menu, select `Right Hand Thumbstick Press` and select an alternative option
 
 ![VRIK 2](https://raw.githubusercontent.com/iAmMe27/Tahrovin/main/img/VRIK2.png)
 
