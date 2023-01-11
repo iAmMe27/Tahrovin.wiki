@@ -2,7 +2,7 @@
 
 **First things first:** I've disabled Yamete by default because it is known to cause issues with regular gameplay such as random teleports across the map. I know there is a new version but it is an SKSE based mod for Skyrim Special Edition/Anniversary Edition and not VR.
 
-Adding back Yamete will ***not*** be covered under official support, please keep any discussions surrounding it to #tahrovin-additions.
+Adding back Yamete will ***not*** be covered under official support, please keep any discussions surrounding it to `#tahrovin-modifications`.
 
 ## Re-adding Yamete
 
