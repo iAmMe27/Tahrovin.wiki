@@ -1,5 +1,7 @@
 Instructions provided by neochiken - please send a love heart their way :)
 
+Grab the mentioned mod [from here](https://www.nexusmods.com/skyrimspecialedition/mods/68164)
+
 ![image](https://user-images.githubusercontent.com/98499526/212560835-3892a03b-fac8-43bd-9968-058f874cdc80.png)
 
 ![image](https://user-images.githubusercontent.com/98499526/212560847-44c403a2-21da-46da-8f57-947c3f2853d3.png)
