@@ -10,11 +10,13 @@
 
 [Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
 
-[Racemenu_ED_Horns_SSE](https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1)
+[Yamete_REDUX_126](https://www.loverslab.com/files/file/24430-yamete-redux/)
+
+[Racemenu_ED_Horns_SSE]("https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1")
 
 [Schlongs_of_Skyrim_SE_VR - v1.0](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
-[SexLab CumTextures Remake v1.2](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats)
+[SexLab CumTextures Remake v1.2](= https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
 
 [SexLab EagerNPCSERev2](https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/)
 
@@ -42,9 +44,7 @@
 
 [SOS - No Futanari Schlong - Addon](https://www.loverslab.com/files/file/13011-sos-no-futanari-schlong-addon/)
 
-[Yamete! V3.2](https://www.loverslab.com/files/file/16057-yamete-abandoned/)
-
-[MoreNastyCrittersSE_v12_8A](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
+[1980638778_BadDogHoodiesV11.8](https://www.loverslab.com/files/file/6593-bad-dog-hoodies-sse/)
 
 ### Google Drive Files
 
