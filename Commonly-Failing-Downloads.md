@@ -65,3 +65,13 @@
 [Troll Bone Armor](https://mega.nz/file/pgoBxSCC#fFby_-XwQnXs3eEjygDnYAvpOaZTAVcv5mswq8pm5nQ)
 
 [ZaZ Animation Pack+ CBBE HDT V.8.0+SEREV3](https://mega.nz/file/WEgGDaCa#wAho2Rphy47Lcd55DEmV50GgN07CMnTjhQ_r9s6dq-I)
+
+### Mediafire Files
+
+[NINI Adler](https://www.mediafire.com/file/ttxnmx35glfnl23/[NINI]+Adler.7z/file)
+
+[NINI Damaged Feather](https://www.mediafire.com/file/bks3dfn1kt62fay/[NINI]+Damaged+Feather.7z/file)
+
+[NINI Deified](https://www.mediafire.com/file/kqr9c72pqnf39mb/%255BNINI%255D_Deified_%255BSE%255D_-_CBBE.7z/file)
+
+[NINI Operator](https://www.mediafire.com/file/bnqmaf6r5odxnd1/%255BNINI%255D_Operator_%255BSE%255D_-_CBBE.7z/file)
