@@ -4,19 +4,37 @@
 
 ### LoversLab Specific Files
 
-[Creature Framework 1.1.0-pre2A-SE](https://www.loverslab.com/files/file/5462-creature-framework-se/)
+[1980638778_BadDogHoodiesV11.8](https://www.loverslab.com/files/file/6593-bad-dog-hoodies-sse/)
+
+[CBPC VRSex v1.4](https://www.loverslab.com/files/file/29662-cbpc-vrsex/)
+
+[Creature Framework 1.1.0-pre2A-SE](https://www.loverslab.com/files/file/5462-creature-framework-se/?do=download&r=678576&confirm=1&t=1)
+
+[CreatureFrameworkV3-1](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
+
+[Devious Devices NG v0.2.9](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+
+[Feminine Khajiit Textures for ERF Futanari CBBE SSE](https://www.loverslab.com/files/file/23131-feminine-khajiit-textures-for-erf-futanari-cbbe-sse/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
+[ModCompatibilityKitsForMNCSEv15_4](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
+
 [Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
 
-[Yamete_REDUX_126](https://www.loverslab.com/files/file/24430-yamete-redux/)
+[Patched SE SL TOOLS Updated](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
-[Racemenu_ED_Horns_SSE](https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/)
+[Racemenu_ED_Horns_SSE](https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1)
+
+[Rydin Animations SLAL Pack_Complete_SSE v0.5a](https://www.loverslab.com/files/file/9187-rydins-animations-resource-pack/)
+
+[Schlongs of Skyrim - SexLab Addon SE 1.1](https://www.loverslab.com/files/file/12923-schlongs-of-skyrim-sexlab-addon/)
 
 [Schlongs_of_Skyrim_SE_VR - v1.0](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
-[SexLab CumTextures Remake v1.2](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
+[SCOE Texture Set - SLACS Plus 4K v1](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
+
+[Sexlab Cum Overlays Extended v0.0.16](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
 
 [SexLab EagerNPCSERev2](https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/)
 
@@ -28,23 +46,33 @@
 
 [SexLabMatchMaker.Rev7](https://www.loverslab.com/files/file/163-sexlab-matchmaker-updated-09172014/)
 
+[SimpleDefeat 1.7.1](https://www.loverslab.com/files/file/27958-simple-defeat/)
+
 [SL VRpatch Beta8 38 - test](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
 [SL VRpatch hotfix for v38](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations_v2.91](https://www.loverslab.com/files/file/5330-billyys-animations-for-se/)
+[SLAL_Billyy_Animations v8.0 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-7-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
 [SLAL_SE](https://www.loverslab.com/files/file/5328-sexlab-animation-loader-sse/)
 
+[SLEnchantress2-4](https://www.loverslab.com/files/file/9712-sexlab-enchantress-se/)
+
 [SOS - Futanari CBBE SSE V1.1b](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
 
 [SOS - No Futanari Schlong - Addon](https://www.loverslab.com/files/file/13011-sos-no-futanari-schlong-addon/)
 
-[1980638778_BadDogHoodiesV11.8](https://www.loverslab.com/files/file/6593-bad-dog-hoodies-sse/)
+[SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20231226)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
+
+[SubmissiveLolaResubmission 2.1.5a](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+
+[Yamete_REDUX_126](https://www.loverslab.com/files/file/24430-yamete-redux/)
+
+[ZaZ 8+ - VRIK No Spin - VR Patch](https://www.loverslab.com/files/file/17253-skyrimvr-patches-vrik-integrations-for-zazdd-camera-spinning-fixes-other-qol-patches/)
 
 ### Google Drive Files
 
@@ -68,10 +96,16 @@
 
 ### Mediafire Files
 
-[NINI Adler](https://www.mediafire.com/file/ttxnmx35glfnl23/[NINI]+Adler.7z/file)
+[More Nasty Critters Animations SE V15_4](https://www.mediafire.com/file/j386qo0w4qjm1b3/More_Nasty_Critters_Animations_SE_V15_4.7z/file)
 
-[NINI Damaged Feather](https://www.mediafire.com/file/bks3dfn1kt62fay/[NINI]+Damaged+Feather.7z/file)
+[Nord Queen [SE] - 4K textures](https://www.mediafire.com/file/loz8ltagu4782tk/Nord_Queen_%255BSE%255D_-_4K_textures.7z/file)
 
-[NINI Deified](https://www.mediafire.com/file/kqr9c72pqnf39mb/%255BNINI%255D_Deified_%255BSE%255D_-_CBBE.7z/file)
+[Nord Queen [SE] - CBBE](https://www.mediafire.com/file/hl8rmbx64o1d8cm/Nord+Queen+[SE]+-+CBBE.7z/file)
 
-[NINI Operator](https://www.mediafire.com/file/bnqmaf6r5odxnd1/%255BNINI%255D_Operator_%255BSE%255D_-_CBBE.7z/file)
+[[NINI] Adler](https://www.mediafire.com/file/ttxnmx35glfnl23/[NINI]+Adler.7z/file)
+
+[[NINI] Damaged Feather](https://www.mediafire.com/file/bks3dfn1kt62fay/[NINI]+Damaged+Feather.7z/file)
+
+[[NINI] Deified [SE] - CBBE](https://www.mediafire.com/file/kqr9c72pqnf39mb/%255BNINI%255D_Deified_%255BSE%255D_-_CBBE.7z/file)
+
+[[NINI] Operator [SE] - CBBE](https://www.mediafire.com/file/bnqmaf6r5odxnd1/%255BNINI%255D_Operator_%255BSE%255D_-_CBBE.7z/file)
