@@ -36,7 +36,7 @@
 
 [Schlongs_of_Skyrim_SE_VR - v1.0](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
-[SCOE Texture Set - SLACS Plus 4K v1](https://www.loverslab.com/files/file/37671-ponzi-dump/#)
+[SCOE Texture Set - SLACS Plus 4K v1](https://www.loverslab.com/files/file/37671-ponzi-dump/#) On forum page under spoiler
 
 [SexLab Aroused Creatures SE v04.14](https://www.loverslab.com/files/file/6022-sexlab-aroused-creatures-se-2024-06-21/?do=download)
 
