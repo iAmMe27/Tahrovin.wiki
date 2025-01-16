@@ -6,7 +6,11 @@
 
 [1980638778_BadDogHoodiesV11.8](https://www.loverslab.com/files/file/6593-bad-dog-hoodies-sse/)
 
-[CBPC VRSex v1.4](https://www.loverslab.com/files/file/29662-cbpc-vrsex/)
+[Assorted Futanari Texture Patches - BnP TRX Horse](= https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
+
+[CBPC VRSex v1.4](= https://www.loverslab.com/files/file/29662-cbpc-vrsex/)
+
+[CBPC VRSex v1.41](https://www.loverslab.com/files/file/29662-cbpc-vrsex/)
 
 [Creature Framework 1.1.0-pre2A-SE](https://www.loverslab.com/files/file/5462-creature-framework-se/?do=download&r=678576&confirm=1&t=1)
 
@@ -14,27 +18,31 @@
 
 [Devious Devices NG v0.2.9](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
+[Dynamic Defeat LRG Patch 1.6.3 for Bane 06082024](= "https://www.loverslab.com/topic/19941-sexlab-defeat/page/556/#comment-3583646/#")
+
 [Feminine Khajiit Textures for ERF Futanari CBBE SSE](https://www.loverslab.com/files/file/23131-feminine-khajiit-textures-for-erf-futanari-cbbe-sse/)
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
-[ModCompatibilityKitsForMNCSEv15_4](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
-
-[Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
+[NIbblesAnim581](= https://www.loverslab.com/topic/161401-nibbles-animation-pack-571-se-conversion/#comment-4256017)
 
 [Patched SE SL TOOLS Updated](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
 [Racemenu_ED_Horns_SSE](https://www.loverslab.com/files/file/11196-equippable-ed-horns-sse/?_fromLogin=1)
 
-[Rydin Animations SLAL Pack_Complete_SSE v0.5a](https://www.loverslab.com/files/file/9187-rydins-animations-resource-pack/)
+[Rydin Animations SLAL Pack_Complete_SSE v0.5a](= https://www.loverslab.com/files/file/9187-rydins-animations-resource-pack/)
 
-[Schlongs of Skyrim - SexLab Addon SE 1.1](https://www.loverslab.com/files/file/12923-schlongs-of-skyrim-sexlab-addon/)
+[Schlongs of Skyrim - SexLab Addon SE 1.1](= https://www.loverslab.com/files/file/12923-schlongs-of-skyrim-sexlab-addon/)
 
 [Schlongs_of_Skyrim_SE_VR - v1.0](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
-[SCOE Texture Set - SLACS Plus 4K v1](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
+[SCOE Texture Set - SLACS Plus 4K v1](https://www.loverslab.com/files/file/37671-ponzi-dump/#)
 
-[Sexlab Cum Overlays Extended v0.0.16](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
+[SexLab Aroused Creatures SE v04.14](= "https://www.loverslab.com/files/file/6022-sexlab-aroused-creatures-se-2024-06-21/?do=download")
+
+[SexLab Aroused v28b Patch (2021_09_29)](= https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/#)
+
+[Sexlab Cum Overlays Extended v0.1.0](https://www.loverslab.com/files/file/37671-ponzi-dump/)
 
 [SexLab EagerNPCSERev2](https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/)
 
@@ -46,7 +54,9 @@
 
 [SexLabMatchMaker.Rev7](https://www.loverslab.com/files/file/163-sexlab-matchmaker-updated-09172014/)
 
-[SimpleDefeat 1.7.1](https://www.loverslab.com/files/file/27958-simple-defeat/)
+[SimpleDefeat 1.7.2](= https://www.loverslab.com/files/file/27958-simple-defeat/)
+
+[SL Defeat SSE.5.3.6 Bane 06082024](= "https://www.loverslab.com/topic/19941-sexlab-defeat/page/556/#comment-3583646")
 
 [SL VRpatch Beta8 38 - test](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
@@ -56,7 +66,7 @@
 
 [SLAL_Billyy_Animations v8.3 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-7-1/)
 
-[SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
+[SLAL_M2MAnimations_SE_v20210222](= https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
 [SLAL_SE](https://www.loverslab.com/files/file/5328-sexlab-animation-loader-sse/)
 
@@ -66,7 +76,7 @@
 
 [SOS - No Futanari Schlong - Addon](https://www.loverslab.com/files/file/13011-sos-no-futanari-schlong-addon/)
 
-[SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20231226)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
+[SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20231226)](= https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SubmissiveLolaResubmission 2.1.5a](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
@@ -76,13 +86,11 @@
 
 ### Google Drive Files
 
-[Elegant Beauty Stunning Eyes Remastered v2](https://drive.google.com/file/d/1sBiw9U05mFboGH5pcGKaA_aliM9bPzaS)
-
-[High_Poly_Head_v1.4_(SE)](https://drive.google.com/file/d/15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq/view?usp=sharing)
+[High_Poly_Head_v1.4_(SE)](https://drive.google.com/uc?id=15_0njBUjHKidNnJPmLXEygzGVWsA3Zbq&export=download)
 
 [Pubic Hair Overlays SE](https://drive.google.com/uc?id=1_sYhna-VKSKFOG8mNA8dWpByvNba42ZG&export=download)
 
-[TAWOBA REMASTERED 6.1 CBBE SE](https://drive.google.com/file/d/1c6Q4AivQcnXN_rio_hNXySf-4x6y5qA1/view)
+[TAWOBA REMASTERED 6.1 CBBE SE](https://drive.google.com/uc?id=1c6Q4AivQcnXN_rio_hNXySf-4x6y5qA1&export=download)
 
 ### Mega Files
 
@@ -91,6 +99,8 @@
 [ED Horns SSE](https://mega.nz/file/o6o1wIhC#dX4vfLGvsYjzUmGxH7ECyyB0KuN3ELB0KFXybH8-Yyk)
 
 [Troll Bone Armor](https://mega.nz/file/pgoBxSCC#fFby_-XwQnXs3eEjygDnYAvpOaZTAVcv5mswq8pm5nQ)
+
+[xLODGen.128](= https://mega.nz/file/sEI3Fb7b#ZZEUfuS8OUpNGNvh3vBHGB7lnWY-GRrJVgnorSoJV7Y)
 
 [ZaZ Animation Pack+ CBBE HDT V.8.0+SEREV3](https://mega.nz/file/WEgGDaCa#wAho2Rphy47Lcd55DEmV50GgN07CMnTjhQ_r9s6dq-I)
 
