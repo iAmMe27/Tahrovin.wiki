@@ -12,7 +12,7 @@
 
 [CBPC VRSex v1.41](https://www.loverslab.com/files/file/29662-cbpc-vrsex/)
 
-[Creature Framework 1.1.0-pre2A-SE](https://www.loverslab.com/files/file/5462-creature-framework-se/?do=download&r=678576&confirm=1&t=1)
+[Creature Framework 1.1.0-pre2A-SE](https://www.loverslab.com/files/file/5462-creature-framework-se/?do=download&r=678576)
 
 [CreatureFrameworkV3-1](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
 
