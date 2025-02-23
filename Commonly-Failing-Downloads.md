@@ -1,5 +1,5 @@
 ### Tahrovin Custom Files
-[Tahrovin specific files are here!](https://mega.nz/folder/XgQX1S4D#mu29mW9flwuY2rE3byoF2g)
+[Tahrovin specific files are here!](https://drive.google.com/drive/folders/1KMyHW9j6k_TU5KN52CFVLfeNn7TxlBMz?usp=sharing)
 
 
 ### LoversLab Specific Files
