@@ -78,7 +78,7 @@
 
 [SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20231226)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
-[SubmissiveLolaResubmission 2.1.5a](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
+[SubmissiveLolaResubmission 2.1.11](https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/)
 
 [Yamete_REDUX_126](https://www.loverslab.com/files/file/24430-yamete-redux/)
 
