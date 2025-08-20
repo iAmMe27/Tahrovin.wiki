@@ -16,7 +16,7 @@
 
 [CreatureFrameworkV3-1](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
 
-[Devious Devices NG v0.2.9](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
+[Devious Devices NG v0.4.0](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
 [Dynamic Defeat LRG Patch 1.6.3 for Bane 06082024](https://www.loverslab.com/topic/19941-sexlab-defeat/page/555/#findComment-3583646)
 
