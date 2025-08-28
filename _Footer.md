@@ -1,1 +1,1 @@
-For Tahrovin support among many other things, join me on the [Jolly Co-operators Discord](https://discord.gg/jolly-coop)
+For Tahrovin support among many other things, join me on the [iAmDiscord](https://discord.gg/iAmModlist)
