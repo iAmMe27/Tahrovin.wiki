@@ -18,7 +18,7 @@
 
 [Devious Devices NG v0.4.0](https://www.loverslab.com/files/file/29779-devious-devices-ng/)
 
-[Dynamic Defeat LRG Patch 1.6.3 for Bane 06082024](https://www.loverslab.com/topic/19941-sexlab-defeat/page/555/#findComment-3583646)
+[Dynamic Defeat LRG Patch 1.6.3 for Bane 06082024](https://www.loverslab.com/files/file/42739-defeat-updated-sele-by-bane-master/)
 
 [Feminine Khajiit Textures for ERF Futanari CBBE SSE](https://www.loverslab.com/files/file/23131-feminine-khajiit-textures-for-erf-futanari-cbbe-sse/)
 
@@ -56,7 +56,7 @@
 
 [SimpleDefeat 1.7.2](https://www.loverslab.com/files/file/27958-simple-defeat/)
 
-[SL Defeat SSE.5.3.6 Bane 06082024](https://www.loverslab.com/topic/19941-sexlab-defeat/page/555/#findComment-3583646)
+[SL Defeat SSE.5.3.6 Bane 06082024](https://www.loverslab.com/files/file/42739-defeat-updated-sele-by-bane-master/)
 
 [SL VRpatch Beta8 38 - test](https://www.loverslab.com/topic/132489-skyrim-sexlab-and-vr/)
 
